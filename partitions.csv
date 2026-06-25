@@ -1,0 +1,11 @@
+# Name,             Type, SubType,   Offset,    Size,      Flags
+nvs,                data, nvs,       0x011000,  0x03F000,
+otadata,            data, ota,       0x050000,  0x002000,
+phy_init,           data, phy,       0x052000,  0x001000,
+nvs_keys,           data, nvs_keys,  0x053000,  0x001000,  encrypted
+esp_secure_cert,    0x3F, ,          0x054000,  0x002000,  encrypted
+fctry,              data, nvs,       0x056000,  0x006000,
+storage,            data, spiffs,    0x060000,  0x200000,
+reserved,           data, fat,       0x260000,  0x1A0000,
+ota_0,              app,  ota_0,     0x400000,  0x600000,
+ota_1,              app,  ota_1,     0xA00000,  0x600000,
